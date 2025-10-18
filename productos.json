@@ -1,0 +1,32 @@
+
+
+  [
+    { "id": 1, "nombre": "Ensalada Caesar", "precio": 12.99, "categoria": "ensaladas", "imagen":"img/ensaladas/caesar.jpg", "descripcion": "" },
+    { "id": 2, "nombre": "Ensladas de Peras", "precio": 12.99, "categoria": "ensaladas", "imagen": "img/ensaladas/pera-quesoAzul.jpg" },
+    { "id": 3, "nombre": "Ensalada de Brocoli", "precio": 12.99, "categoria": "ensaladas", "imagen": "img/ensaladas/brocoli-con-queso.jpg" },
+    { "id": 4, "nombre": "Ensalda Estrella de Mar", "precio": 12.99, "categoria": "ensaladas", "imagen": "img/ensaladas/estrella.png" },
+    { "id": 5, "nombre": "Ensalada Mediterranea", "precio": 12.99, "categoria": "ensaladas", "imagen": "img/ensaladas/mediterranea.webp" },
+    { "id": 6, "nombre": "Ensalada Mixta", "precio": 12.99, "categoria": "ensaladas", "imagen": "img/ensaladas/mixta.jpg" },
+    { "id": 7, "nombre": "Ensalada Nicoise", "precio": 12.99, "categoria": "ensaladas", "imagen": "img/ensaladas/nicosise.jpg" },
+    { "id": 8, "nombre": "Ensalada de frutas", "precio": 12.99, "categoria": "postres", "imagen": "img/postres/ensaladas-de-frutas.jpg" },
+    { "id": 9, "nombre": "Flan", "precio": 12.99, "categoria": "postres", "imagen": "img/postres/flan.jpg", "descripcion": "" },
+    { "id": 10, "nombre": "Panqueque de Dulce de Leche", "precio": 12.99, "categoria": "postres", "imagen": "img/postres/panqueque-dulce-de-leche.jpg", "descripcion":"" },
+    { "id": 11, "nombre": "Plato de Frutas", "precio": 12.99, "categoria": "postres", "imagen": "img/postres/plato-de-frutas.jpg", "descripcion":"" },
+    { "id": 12, "nombre": "Vigilante de Batata", "precio": 12.99, "categoria": "postres", "imagen": "img/postres/vigilante-batata.jpg", "descripcion":"" },
+    { "id": 13, "nombre": "Vigilantes de Membrillo", "precio": 12.99, "categoria": "postres", "imagen": "img/postres/vigilante-membrillo.jpg", "descripcion":"" },
+    { "id": 14, "nombre": "Volcan de Chocolate", "precio": 12.99, "categoria": "postres", "imagen": "img/postres/volcan-de-chocolate.jpg", "descripcion":"" }
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ]
+  
